@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍽️ Food Order App</h1>
+<button onclick="logout()">Logout</button>
+
+<div class="menu">
+
+    <div class="item">
+        <h3>🍗 Chicken Biryani</h3>
+        <p>₹500</p>
+        <button onclick="addToCart('Chicken Biryani',200)">Add</button>
+    </div>
+
+    <div class="item">
+        <h3>🐟 Fish Fry</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Fish Fry',250)">Add</button>
+    </div>
+
+    <div class="item">
+        <h3>🦐 Prawn Masala</h3>
+        <p>₹300</p>
+        <button onclick="addToCart('Prawn Masala',300)">Add</button>
+    </div>
+
+    <div class="item">
+        <h3>🥩 Mutton Curry</h3>
+        <p>₹350</p>
+        <button onclick="addToCart('Mutton Curry',350)">Add</button>
+    </div>
+
+</div>
+
+<h2>🛒 Cart</h2>
+<ul id="cart"></ul>
+<h3 id="total">Total: ₹0</h3>
+
+<button onclick="placeOrder()">Place Order</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
